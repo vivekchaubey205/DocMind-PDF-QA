@@ -1,7 +1,8 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
+from env.config import DATABASE_API
 
-DATABASE_URL = "mysql+pymysql://root:scan@localhost:3306/documind"
+DATABASE_URL = DATABASE_API
 
 engine = create_engine(
     DATABASE_URL,
